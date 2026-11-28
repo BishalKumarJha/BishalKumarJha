@@ -1,0 +1,304 @@
+# Forms for Pages CMS (https://app.pagescms.org).
+# Each entry below becomes an item in the CMS sidebar. Saving a form commits the JSON file to GitHub.
+
+media:
+  - name: images
+    label: Images
+    input: images
+    output: /images
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+  - name: files
+    label: Files
+    input: files
+    output: /files
+    categories: [document]
+
+content:
+  - name: profile
+    label: Profile
+    type: file
+    path: content/profile.json
+    format: json
+    fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+      - name: credentials
+        label: Letters after your name
+        type: string
+        description: For example EIT, or PE once you are licensed. Leave empty to hide.
+      - name: role
+        label: Role line under your name
+        type: string
+      - name: summary
+        label: Summary at the top of the page
+        type: text
+      - name: status
+        label: Availability
+        type: string
+        description: Leave empty to hide the availability line.
+      - name: highlights
+        label: Highlights under your name
+        type: string
+        list:
+          max: 4
+      - name: photo
+        label: Photo
+        type: image
+        description: A portrait JPG about 800 px wide and under 300 KB. Leave empty to hide the photo.
+        options:
+          media: images
+      - name: location
+        label: Location
+        type: string
+      - name: email
+        label: Email
+        type: string
+      - name: linkedin
+        label: LinkedIn address
+        type: string
+      - name: resume
+        label: Resume PDF
+        type: file
+        description: GitHub replaces this file automatically when resume/resume.tex changes.
+        options:
+          media: files
+      - name: portfolio
+        label: Portfolio PDF (optional)
+        type: file
+        description: A short PDF of your best projects. It appears in the contact section. Leave empty to hide it.
+        options:
+          media: files
+
+  - name: capabilities
+    label: What I do
+    type: file
+    path: content/capabilities.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Area of work
+        type: string
+        required: true
+        description: For example Building design or Bridges and infrastructure.
+      - name: text
+        label: What you did
+        type: text
+        description: Two or three sentences with real examples.
+      - name: codes
+        label: Codes and standards
+        type: string
+        description: Separate with commas. Leave empty to hide.
+      - name: tools
+        label: Software
+        type: string
+        description: Separate with commas. Leave empty to hide.
+
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: slug
+        label: Short web name
+        type: string
+        required: true
+        pattern: "^[a-z0-9-]+$"
+        description: Lowercase letters, numbers and hyphens, used in the project's link. For example truss-bridge.
+      - name: category
+        label: Category
+        type: select
+        options:
+          values: [Buildings, Bridges, Infrastructure, Research]
+      - name: context
+        label: Context
+        type: string
+        description: For example Graduate project, SIUE. Leave empty if it doesn't apply.
+      - name: location
+        label: Location
+        type: string
+      - name: system
+        label: Structural system or material
+        type: string
+      - name: featured
+        label: Full case study near the top
+        type: boolean
+        description: Turn on for your strongest three or four projects. They show every figure large. The rest appear as cards that open in a window.
+      - name: summary
+        label: Card summary
+        type: text
+        description: One or two sentences shown on the project card.
+      - name: challenge
+        label: Challenge
+        type: text
+      - name: approach
+        label: Approach
+        type: text
+      - name: outcome
+        label: Outcome
+        type: text
+      - name: tools
+        label: Tools and codes
+        type: string
+        list: true
+      - name: stats
+        label: Key numbers (case studies only)
+        type: object
+        list:
+          max: 4
+        fields:
+          - name: value
+            label: Number
+            type: string
+          - name: label
+            label: Label
+            type: string
+      - name: link_label
+        label: Link text
+        type: string
+        description: For example Read the paper. Leave empty for no link.
+      - name: link_url
+        label: Link address
+        type: string
+      - name: figures
+        label: Figures
+        type: object
+        list: true
+        description: Case studies show every figure in this order. Cards use the first one. Upload drawings, models or screenshots.
+        fields:
+          - name: image
+            label: Image
+            type: image
+            options:
+              media: images
+          - name: caption
+            label: Caption
+            type: string
+          - name: background
+            label: Background behind the image
+            type: select
+            options:
+              values:
+                - name: light
+                  label: Light
+                - name: dark
+                  label: Dark (CAD screens on black)
+
+  - name: experience
+    label: Experience
+    type: file
+    path: content/experience.json
+    format: json
+    list: true
+    fields:
+      - name: role
+        label: Job title
+        type: string
+        required: true
+      - name: organization
+        label: Company or project
+        type: string
+      - name: location
+        label: Location
+        type: string
+      - name: start
+        label: Start
+        type: string
+        description: Month and year, for example Jul 2026. The year shows in the timeline bubble.
+      - name: end
+        label: End
+        type: string
+        description: Month and year, or Present.
+      - name: points
+        label: What you did
+        type: text
+        list: true
+
+  - name: education
+    label: Education
+    type: file
+    path: content/education.json
+    format: json
+    list: true
+    fields:
+      - name: degree
+        label: Degree
+        type: string
+        required: true
+      - name: school
+        label: School
+        type: string
+      - name: date
+        label: Date
+        type: string
+      - name: grade
+        label: GPA or grade
+        type: string
+      - name: details
+        label: Details
+        type: text
+
+  - name: skills
+    label: Skills
+    type: file
+    path: content/skills.json
+    format: json
+    list: true
+    fields:
+      - name: group
+        label: Group
+        type: string
+        required: true
+      - name: items
+        label: Items
+        type: string
+        list: true
+
+  - name: licenses
+    label: Licenses and credentials
+    type: file
+    path: content/licenses.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Credential
+        type: string
+        required: true
+      - name: detail
+        label: Detail
+        type: string
+        description: Issuing body or number. Leave empty if none.
+
+  - name: publications
+    label: Publications
+    type: file
+    path: content/publications.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: authors
+        label: Authors
+        type: string
+      - name: venue
+        label: Journal and issue
+        type: string
+      - name: year
+        label: Year
+        type: string
+      - name: url
+        label: Link (DOI)
+        type: string
