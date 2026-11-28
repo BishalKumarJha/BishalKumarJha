@@ -1,0 +1,60 @@
+[
+  {
+    "group": "Structural software",
+    "items": [
+      "ENERCALC",
+      "ForteWEB",
+      "RISA-3D",
+      "STAAD.Pro",
+      "ETABS",
+      "SAP2000",
+      "SAFE",
+      "Tekla Structures",
+      "ANSYS",
+      "Mathcad"
+    ]
+  },
+  {
+    "group": "Design and drafting",
+    "items": [
+      "AutoCAD",
+      "Revit",
+      "Civil 3D",
+      "MicroStation",
+      "Bluebeam"
+    ]
+  },
+  {
+    "group": "Codes and standards",
+    "items": [
+      "IBC",
+      "IRC",
+      "ASCE 7-22/7-16",
+      "ACI 318-19/318-14",
+      "AISC 360-22/360-16",
+      "NDS",
+      "AASHTO",
+      "Nepal Building Code",
+      "IS 456-2000"
+    ]
+  },
+  {
+    "group": "Analysis methods",
+    "items": [
+      "Nonlinear static and eigenvalue buckling FEA",
+      "ASD load combinations",
+      "Machine learning regression and classification",
+      "Hand calculations with spreadsheet checks"
+    ]
+  },
+  {
+    "group": "Programming and office",
+    "items": [
+      "Python",
+      "Excel",
+      "Word",
+      "PowerPoint",
+      "Outlook"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Building design",
+    "text": "Gravity and lateral systems in wood, steel and concrete. In St. Louis I designed joists, headers, steel beams, connections and moment frames for residential and light commercial projects. In Nepal I designed reinforced concrete buildings in a high-seismic region.",
+    "codes": "IBC, IRC, ASCE 7, ACI 318, AISC 360, NDS",
+    "tools": "ENERCALC, ForteWEB, RISA-3D, ETABS, SAFE, Revit, AutoCAD"
+  },
+  {
+    "title": "Bridges and infrastructure",
+    "text": "Bridges and expressway structures on a 72 km fast-track project in Nepal, a steel truss bridge designed and built at SIUE, a cantilever retaining wall, an elevated water tank and water supply systems.",
+    "codes": "AASHTO, Nepal Road Standard",
+    "tools": "STAAD.Pro, SAP2000, Tekla Structures, AutoCAD"
+  },
+  {
+    "title": "Field and construction",
+    "text": "Daily inspections of foundations, piers, girders, decks and bearings on IDOT's I-270 Chain of Rocks Bridge, checking reinforcement and concrete placement against shop drawings. I wrote the structural assessment reports and construction documentation.",
+    "codes": "IDOT standards, AASHTO",
+    "tools": "Bluebeam"
+  },
+  {
+    "title": "Analysis and research",
+    "text": "Nonlinear and buckling finite element analysis of imperfect columns, and machine learning models that predict the capacity and failure mode of CFRP-strengthened steel beams, published in Designs.",
+    "codes": "",
+    "tools": "ANSYS, Python, Mathcad, Excel"
+  }
+]

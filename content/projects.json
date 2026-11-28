@@ -1,0 +1,284 @@
+[
+  {
+    "title": "Office building",
+    "slug": "office-building",
+    "category": "Buildings",
+    "context": "Professional project, Nepal",
+    "location": "Nepal",
+    "system": "Reinforced concrete frame in a high-seismic region",
+    "featured": true,
+    "summary": "Reinforced concrete office building analyzed and designed in ETABS, with the foundation designed in SAFE.",
+    "challenge": "Design an office building for gravity and seismic loads in a high-seismic region of Nepal.",
+    "approach": "I modeled the structure and applied loads in ETABS, designed the foundation in SAFE, and prepared the structural drawings in AutoCAD.",
+    "outcome": "",
+    "tools": [
+      "ETABS",
+      "SAFE",
+      "AutoCAD"
+    ],
+    "stats": [],
+    "link_label": "",
+    "link_url": "",
+    "figures": [
+      {
+        "image": "/images/office-model.webp",
+        "caption": "ETABS model",
+        "background": "light"
+      },
+      {
+        "image": "/images/office-plan.webp",
+        "caption": "Ground floor plan",
+        "background": "light"
+      },
+      {
+        "image": "/images/office-section.webp",
+        "caption": "Building section through the stair",
+        "background": "light"
+      },
+      {
+        "image": "/images/office-loads.webp",
+        "caption": "Applied loads in ETABS",
+        "background": "light"
+      }
+    ]
+  },
+  {
+    "title": "Steel truss bridge",
+    "slug": "truss-bridge",
+    "category": "Bridges",
+    "context": "Graduate project, SIUE",
+    "location": "Edwardsville, Illinois",
+    "system": "Steel truss",
+    "featured": true,
+    "summary": "Steel truss bridge model designed, analyzed, fabricated and built to AISC and ASCE requirements.",
+    "challenge": "Design a steel bridge model that could actually be fabricated and built, following AISC and ASCE requirements.",
+    "approach": "I ran the analysis and design in STAAD.Pro, drafted the plans and layouts in AutoCAD, and modeled the steel connections in Tekla to check constructability.",
+    "outcome": "The bridge was fabricated and built.",
+    "tools": [
+      "STAAD.Pro",
+      "AutoCAD",
+      "Tekla Structures"
+    ],
+    "stats": [],
+    "link_label": "",
+    "link_url": "",
+    "figures": [
+      {
+        "image": "/images/bridge-model.webp",
+        "caption": "STAAD.Pro model with applied loads",
+        "background": "light"
+      },
+      {
+        "image": "/images/bridge-stringer.webp",
+        "caption": "North side stringer",
+        "background": "light"
+      },
+      {
+        "image": "/images/bridge-plan.webp",
+        "caption": "Deck plan",
+        "background": "light"
+      }
+    ]
+  },
+  {
+    "title": "Three-story concrete building",
+    "slug": "rc-building",
+    "category": "Buildings",
+    "context": "Graduate project, SIUE",
+    "location": "Edwardsville, Illinois",
+    "system": "Reinforced concrete frame",
+    "featured": true,
+    "summary": "Three-story reinforced concrete residential building with ASCE 7-16 snow and wind loads, designed in STAAD.Pro.",
+    "challenge": "Design a three-story reinforced concrete residential building with a stair enclosure at the roof, tying theory to a realistic project.",
+    "approach": "I applied ASCE 7-16 loads, with snow and wind values from the ASCE Hazards Report, analyzed and designed the frame in STAAD.Pro, and drew the plans and elevations in AutoCAD.",
+    "outcome": "",
+    "tools": [
+      "STAAD.Pro",
+      "AutoCAD",
+      "ASCE 7-16"
+    ],
+    "stats": [],
+    "link_label": "",
+    "link_url": "",
+    "figures": [
+      {
+        "image": "/images/rc-model.webp",
+        "caption": "STAAD.Pro frame model",
+        "background": "light"
+      },
+      {
+        "image": "/images/rc-plan.webp",
+        "caption": "Floor plan",
+        "background": "light"
+      },
+      {
+        "image": "/images/rc-elevation.webp",
+        "caption": "Front elevation",
+        "background": "light"
+      }
+    ]
+  },
+  {
+    "title": "Machine learning prediction of CFRP-strengthened steel beams",
+    "slug": "cfrp-ml",
+    "category": "Research",
+    "context": "M.S. thesis, SIUE, 2026",
+    "location": "Edwardsville, Illinois",
+    "system": "Steel I-beams strengthened with bonded CFRP plates",
+    "featured": true,
+    "summary": "Models that predict the ultimate load and governing failure mode of CFRP-strengthened steel beams in milliseconds.",
+    "challenge": "Steel beams strengthened with bonded CFRP plates are usually checked with simplified hand methods or with finite element models that take hours per case. Neither suits comparing many retrofit options.",
+    "approach": "I compiled a 292-specimen database from nine experimental and FEA studies with standardized units and traceable sources. I trained and compared random forest, gradient boosting, XGBoost, LightGBM, CatBoost and neural network models in Python on seven mechanics-based features, and validated them under four schemes, including grouped cross-validation by source study.",
+    "outcome": "The tool returns ultimate load and the governing failure mode in milliseconds, so strengthening schemes can be screened quickly within the range of the data. The study is published in Designs (MDPI), November 2026.",
+    "tools": [
+      "Python",
+      "XGBoost",
+      "LightGBM",
+      "CatBoost",
+      "SHAP"
+    ],
+    "stats": [
+      {
+        "value": "292",
+        "label": "specimens"
+      },
+      {
+        "value": "9",
+        "label": "source studies"
+      },
+      {
+        "value": "7",
+        "label": "input features"
+      },
+      {
+        "value": "4",
+        "label": "validation schemes"
+      }
+    ],
+    "link_label": "Read the paper",
+    "link_url": "https://doi.org/10.3390/designs10060125",
+    "figures": [
+      {
+        "image": "/images/ml-parity.webp",
+        "caption": "Predicted vs. measured ultimate load, random split",
+        "background": "light"
+      },
+      {
+        "image": "/images/ml-shap.webp",
+        "caption": "Global feature importance from SHAP values, gradient boosting model",
+        "background": "light"
+      },
+      {
+        "image": "/images/ml-tool.webp",
+        "caption": "Prediction tool with design inputs and the training data ranges",
+        "background": "dark"
+      }
+    ]
+  },
+  {
+    "title": "Buckling of imperfect columns",
+    "slug": "column-buckling",
+    "category": "Research",
+    "context": "Graduate project, SIUE",
+    "location": "Edwardsville, Illinois",
+    "system": "Compression members with imperfections and eccentric load",
+    "featured": false,
+    "summary": "Nonlinear finite element study of how imperfections and load eccentricity lower column capacity.",
+    "challenge": "Real columns have initial imperfections and eccentric loads that make them buckle earlier than idealized theory predicts.",
+    "approach": "I modeled imperfections and eccentric loading in ANSYS Workbench with nonlinear static analysis across several cases.",
+    "outcome": "Critical loads, deflections and failure modes from the models were compared with experimental data to confirm the approach.",
+    "tools": [
+      "ANSYS Workbench"
+    ],
+    "stats": [],
+    "link_label": "",
+    "link_url": "",
+    "figures": [
+      {
+        "image": "/images/fea-curves.webp",
+        "caption": "Load vs. end shortening for a range of load eccentricities",
+        "background": "light"
+      },
+      {
+        "image": "/images/fea-mode-1.webp",
+        "caption": "Buckled shape in ANSYS",
+        "background": "light"
+      },
+      {
+        "image": "/images/fea-mode-2.webp",
+        "caption": "Buckled shape, second case",
+        "background": "light"
+      }
+    ]
+  },
+  {
+    "title": "Overhead water tank",
+    "slug": "water-tank",
+    "category": "Infrastructure",
+    "context": "",
+    "location": "",
+    "system": "Reinforced concrete elevated tank",
+    "featured": false,
+    "summary": "Elevated water tank designed from concept through reinforcement detailing, with hand calculations checked in Excel.",
+    "challenge": "Design an overhead water tank from conceptual design through structural detailing.",
+    "approach": "I calculated dead, live, wind and seismic loads by hand, built Excel spreadsheets to automate and verify the design calculations, and prepared the structural drawings in AutoCAD.",
+    "outcome": "",
+    "tools": [
+      "Hand calculations",
+      "Excel",
+      "AutoCAD"
+    ],
+    "stats": [],
+    "link_label": "",
+    "link_url": "",
+    "figures": [
+      {
+        "image": "/images/tank-section.webp",
+        "caption": "Tank section with reinforcement",
+        "background": "dark"
+      },
+      {
+        "image": "/images/tank-dome.webp",
+        "caption": "Reinforcement details in the tank",
+        "background": "dark"
+      },
+      {
+        "image": "/images/tank-girder.webp",
+        "caption": "Reinforcement in the ring girder, columns and braces",
+        "background": "dark"
+      }
+    ]
+  },
+  {
+    "title": "Cantilever retaining wall",
+    "slug": "retaining-wall",
+    "category": "Infrastructure",
+    "context": "",
+    "location": "",
+    "system": "Reinforced concrete cantilever wall",
+    "featured": false,
+    "summary": "Reinforced concrete cantilever wall retaining a sloped embankment, checked for sliding, overturning and bearing.",
+    "challenge": "Retain a sloped soil embankment with a reinforced concrete cantilever wall.",
+    "approach": "I calculated soil, hydrostatic and surcharge loads, checked sliding, overturning and bearing, derived the design actions by hand and verified them in Excel, then sized the reinforcement.",
+    "outcome": "",
+    "tools": [
+      "Hand calculations",
+      "Excel"
+    ],
+    "stats": [],
+    "link_label": "",
+    "link_url": "",
+    "figures": [
+      {
+        "image": "/images/wall-section.webp",
+        "caption": "Section C-C with reinforcement",
+        "background": "dark"
+      },
+      {
+        "image": "/images/wall-details.webp",
+        "caption": "Section dimensions",
+        "background": "dark"
+      }
+    ]
+  }
+]

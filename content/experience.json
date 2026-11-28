@@ -1,0 +1,59 @@
+[
+  {
+    "role": "Structural Engineer (EIT)",
+    "organization": "Srote & Co. Architects",
+    "location": "St. Louis, MO",
+    "start": "Jul 2026",
+    "end": "Oct 2026",
+    "points": [
+      "Designed gravity and lateral load resisting systems for residential and light commercial projects per IRC and IBC, sizing TJI joists, LVL headers and beams in ENERCALC and ForteWEB.",
+      "Developed structural concepts and framing systems with the architectural team, reviewing plans for structural impact and verifying load paths through roof, hip and vaulted framing.",
+      "Modeled and designed lintels and moment frames in RISA-3D.",
+      "Designed steel beams and connections using ASD load combinations."
+    ]
+  },
+  {
+    "role": "Civil Structural Engineer Intern",
+    "organization": "IDOT I-270 Chain of Rocks Bridge over the Mississippi River (76J90)",
+    "location": "Collinsville, IL",
+    "start": "May 2025",
+    "end": "Aug 2025",
+    "points": [
+      "Coordinated structural and geotechnical teams to keep work in line with IDOT standards and AASHTO specifications through daily site monitoring and quality inspections.",
+      "Inspected foundations, piers, girders, decks and bearings, checking reinforcement and concrete placement against shop drawings.",
+      "Prepared structural assessment reports and construction documentation in Bluebeam."
+    ]
+  },
+  {
+    "role": "Civil Engineer",
+    "organization": "Expert Engineering Solution Pvt. Ltd.",
+    "location": "Kathmandu, Nepal",
+    "start": "Jul 2022",
+    "end": "Jul 2024",
+    "points": [
+      "Analyzed and designed buildings in ETABS, SAP2000 and SAFE to the Nepal Building Code, IS 456-2000 and seismic design standards.",
+      "Produced structural drawings in AutoCAD and Revit models for SD through CD deliverables, and coordinated foundation and seismic design with geotechnical engineers and architects."
+    ]
+  },
+  {
+    "role": "Civil Engineer",
+    "organization": "Kathmandu Terai/Madhesh Fast Track Expressway Road Project",
+    "location": "Kathmandu, Nepal",
+    "start": "Aug 2020",
+    "end": "Jun 2022",
+    "points": [
+      "Analyzed and designed bridges and expressway structures on a 72 km fast-track project per the Nepal Road Standard (NRS 2070).",
+      "Ran DGPS surveys for highway alignment and CBR testing of subgrade for pavement design."
+    ]
+  },
+  {
+    "role": "Civil Engineer",
+    "organization": "Group of Engineers Consultant Pvt. Ltd.",
+    "location": "Kathmandu, Nepal",
+    "start": "Jun 2019",
+    "end": "Jul 2020",
+    "points": [
+      "Analyzed and designed water supply infrastructure in Butwal and Nepalgunj and a sanitary landfill site in Nuwakot-Dhading using SAP2000, Excel and Mathcad."
+    ]
+  }
+]
