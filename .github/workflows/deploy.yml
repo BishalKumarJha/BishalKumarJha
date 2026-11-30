@@ -1,0 +1,97 @@
+name: Build and deploy
+
+# Runs on every change to the main branch, including saves from Pages CMS.
+# 1. Rebuilds files/Bishal_Jha_Resume.pdf whenever something in resume/ is newer than the PDF.
+#    If LaTeX fails, the run shows a red X, but the rest of the site still publishes.
+# 2. Publishes the site to GitHub Pages, unless the repository variable HOST names another host (netlify or vercel).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  resume:
+    name: Rebuild the resume PDF
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the latest version
+        uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: See whether the PDF is out of date
+        id: check
+        run: |
+          if [ -f resume/resume.tex ]; then
+            source_time="$(git log -1 --format=%ct -- resume)"
+            pdf_time="$(git log -1 --format=%ct -- files/Bishal_Jha_Resume.pdf)"
+            if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || [ "${source_time:-0}" -gt "${pdf_time:-0}" ]; then
+              echo "needed=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Build the PDF from LaTeX
+        if: steps.check.outputs.needed == 'true'
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume.tex
+          working_directory: resume
+
+      - name: Save the PDF in the repository
+        if: steps.check.outputs.needed == 'true'
+        run: |
+          cp resume/resume.pdf files/Bishal_Jha_Resume.pdf
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add files/Bishal_Jha_Resume.pdf
+          git commit -m "Rebuild resume PDF" || exit 0
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  build:
+    name: Collect the site
+    needs: resume
+    if: ${{ !cancelled() && (vars.HOST == '' || vars.HOST == 'github') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the latest version
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Collect the site files
+        run: |
+          mkdir -p _site
+          cp -r index.html content images files _site/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
