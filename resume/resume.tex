@@ -1,9 +1,9 @@
 %-------------------------
-% Resume of Bishal Kumar Jha, EIT
-% Layout based on Jake Gutierrez's resume template (MIT License), itself based on sb2nov/resume.
-% To update the website's resume: paste your Overleaf source over this file and commit.
-% GitHub rebuilds files/Bishal_Jha_Resume.pdf automatically.
-%-------------------------
+% Resume in Latex, automated build with github actions
+% Author : Bishal Jha
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
 
 \documentclass[a4paper,11pt]{article}
 
@@ -20,34 +20,47 @@
 \usepackage{tabularx}
 \input{glyphtounicode}
 
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+ \usepackage{charter}
+
+
 \pagestyle{fancy}
-\fancyhf{}
+\fancyhf{} % clear all header and footer fields
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Margins
+% Adjust margins
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.65in}
-\addtolength{\textheight}{1.3in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
 
 \urlstyle{same}
+
 \raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Section headings
+% Sections formatting
 \titleformat{\section}{
   \vspace{-4pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
-% Machine readable text for applicant tracking systems
+% Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
 
 %-------------------------
-% Commands
+% Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
     {#1 \vspace{-2pt}}
@@ -62,25 +75,48 @@
     \end{tabular*}\vspace{-7pt}
 }
 
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=-1pt,topsep=2pt]}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 %-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
 \begin{document}
 
 % ----------HEADING----------
 \begin{center}
-	\textbf{\Huge \scshape Bishal Kumar Jha, EIT} \\ \vspace{1pt}
-	\href{mailto:jhabishal.engineer@gmail.com}{\underline{jhabishal.engineer@gmail.com}} $|$ 510-394-8643 $|$ \href{https://linkedin.com/in/bishaljha}{\underline{linkedin.com/in/bishaljha}} $|$ Glen Carbon, IL\\
+	\textbf{\Huge \scshape Bishal Kumar Jha, EIT} \\[6pt]
+	\small \href{mailto:jhabishal.engineer@gmail.com}{\underline{jhabishal.engineer@gmail.com}} $|$ 510-394-8643 $|$ \href{https://linkedin.com/in/bishaljha}{\underline{linkedin.com/in/bishaljha}} $|$ \href{https://www.bishaljha.com.np}{\underline{bishaljha.com.np}} $|$ \mbox{Glen Carbon, IL}\\
 \end{center}
 
 
 %-----------SUMMARY-----------
 \section{Summary}
+
+%\small{Structural Engineer (EIT) with an M.S. in Structural Engineering (4.0 GPA) and experience designing reinforced concrete water containment structures, foundations and a cantilever retaining wall per ACI, plus seismic building design. Proficient in SAP2000, STAAD Pro, ANSYS and AutoCAD, with construction quality inspection and field reporting experience on an IDOT bridge project.}
+
 % --- OPTION A: buildings (default). Swap in B (bridge) or C (research/FEA) below as needed ---
 \small{Structural Engineer (Engineer in Training, EIT) with an M.S. in Structural Engineering (4.0 GPA) and U.S. experience in structural design of residential and light commercial buildings per IBC and IRC. Wood and steel framing design in ENERCALC, ForteWEB, RISA-3D, and STAAD Pro. Prior building, bridge, and expressway design experience in Nepal.}
 % \small{Structural Engineer (EIT) with an M.S. in Structural Engineering, IDOT bridge field experience (I-270 Mississippi River Bridge), and prior bridge and expressway design on a 72 km project. Experienced with AASHTO and IDOT standards, structural and geotechnical coordination, shop drawing review, and Bluebeam documentation. Proficient in STAAD Pro, SAP2000, and Tekla.}
@@ -123,9 +159,9 @@
 {IDOT I-270 Chain of Rocks River Bridge Over Mississippi River (76J90)}{May 2025 -- Aug. 2025}
 {Civil Structural Engineer Intern}{Collinsville, IL}
 \resumeItemListStart
-\resumeItem{Coordinated structural and geotechnical teams to keep work in line with \textbf{IDOT standards and AASHTO specifications} through daily site monitoring and quality inspections.}
+\resumeItem{Coordinated with structural and geotechnical teams to verify work met \textbf{IDOT standards and AASHTO specifications} through daily site monitoring and quality inspections.}
 \resumeItem{Inspected foundations, piers, girders, decks, and bearings, checking \textbf{reinforcement and concrete placement} against shop drawings.}
-\resumeItem{Prepared structural \textbf{assessment reports} and \textbf{construction documentation} in \textbf{Bluebeam}.}
+\resumeItem{Prepared \textbf{field inspection reports} and marked-up \textbf{construction documentation} using \textbf{Bluebeam}.}
 \resumeItemListEnd
 \vspace{2pt}
 
@@ -134,16 +170,16 @@
 {Civil Engineer}{Kathmandu, Nepal}
 \resumeItemListStart
 \resumeItem{Analyzed and designed buildings in \textbf{ETABS, SAP2000, and SAFE} to \textbf{Nepal Building Code, IS 456-2000, and seismic design standards}.}
-\resumeItem{Produced structural drawings in \textbf{AutoCAD} and \textbf{Revit} models for SD through CD deliverables, and coordinated \textbf{foundation and seismic design} with geotechnical engineers and architects.}
+\resumeItem{Produced structural drawings in \textbf{AutoCAD} and 3D models in \textbf{Revit} for SD through CD deliverables, and coordinated \textbf{foundation and seismic design} with geotechnical engineers and architects.}
 \resumeItemListEnd
 \vspace{2pt}
 
 \resumeSubheading
-{Kathmandu Terai/Madhesh Fast Track Expressway Road Project}{Aug. 2020 -- June 2022}
+{Kathmandu Terai/Madesh Fast Track Expressway Road Project}{Aug. 2020 -- June 2022}
 {Civil Engineer}{Kathmandu, Nepal}
 \resumeItemListStart
 \resumeItem{Analyzed and designed \textbf{bridges and expressway structures} on a 72 km fast-track project per \textbf{Nepal Road Standard (NRS 2070)}.}
-\resumeItem{Ran \textbf{DGPS surveys} for highway alignment and \textbf{CBR testing} of subgrade for pavement design.}
+%\resumeItem{Ran \textbf{DGPS surveys} for highway alignment and \textbf{CBR testing} of subgrade for pavement design.}
 \resumeItemListEnd
 \vspace{2pt}
 
@@ -151,7 +187,7 @@
 {Group of Engineers Consultant Pvt. Ltd.}{June 2019 -- July 2020}
 {Civil Engineer}{Kathmandu, Nepal}
 \resumeItemListStart
-\resumeItem{Analyzed and designed water supply infrastructure in Butwal and Nepalgunj and a sanitary landfill site in Nuwakot-Dhading using \textbf{SAP2000, Excel, and Mathcad}.}
+\resumeItem{Analyzed and designed water supply infrastructure in Butwal and Nepalgunj and a sanitary landfill site in Nuwakot-Dhading using \textbf{ETABS, SAP2000, Excel, and Mathcad}; conducted site inspections.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -162,18 +198,19 @@
 \begin{itemize}[leftmargin=0.15in, label={}]
 	\setlength\itemsep{-2pt}
 	\small{\item{
-		\textbf{Structural Software}{: ENERCALC, ForteWEB, RISA-3D, STAAD Pro, ETABS, SAP2000, SAFE, Tekla, ANSYS, Mathcad} \\
+		      \textbf{Structural Software}{: ENERCALC, ForteWEB, RISA-3D, STAAD Pro, ETABS, SAP2000, SAFE, Tekla, ANSYS, Mathcad} \\
 		}
 		\item{
-		\textbf{Design \& Drafting}{: AutoCAD, Revit, Civil 3D, MicroStation, Bluebeam} \\
+		      \textbf{Design \& Drafting}{: AutoCAD, Revit, Civil 3D, MicroStation, Bluebeam} \\
 		}
-		\item{
-		\textbf{Standards \& Codes}{: IBC, IRC, ASCE 7-22/7-16, ACI 318-19/318-14, AISC 360-22/360-16, NDS, AASHTO, Nepal Building Code, IS 456-2000} \\
+        \item{
+		      \textbf{Standards \& Codes}{: IBC, IRC, ASCE 7-22/7-16, ACI 318-19/318-14, AISC 360-22/360-16, NDS, AASHTO, Nepal Building Code, IS 456-2000} \\
 		}
-		\item{
-		\textbf{Programming \& Office}{: Python, Excel, Word, PowerPoint, Outlook} \\
+            \item{
+		%\textbf{Programming \& Languages}{: Python, Excel (automated design spreadsheets) $|$ English, Hindi, Nepali} \\
+        \textbf{Programming \& Languages}{: Python, Excel (automated design spreadsheets), MS Office (Word, Excel, Outlook)} \\
 		}
-	}
+               }
 \end{itemize}
 
 
@@ -183,12 +220,12 @@
 	\setlength\itemsep{-2pt}
 	\small{
 		\item{
-		\textbf{Certifications:}{ EIT, Michigan $|$ FE Exam Passed (NCEES) $|$ Licensed Civil Engineer, Nepal (NEC No. 23320)} \\
+		      \textbf{Certifications:}{ EIT, Michigan $|$ FE Exam Passed (NCEES) $|$ Licensed Civil Engineer, Nepal (NEC No. 23320)} \\
 		}
 		\item{
-		\textbf{Memberships \& Awards:}{ Nepal Engineers' Association (NEA No. 36693) $|$ Best Aggregate Percentage Award} \\
+		      \textbf{Memberships \& Awards:}{ Nepal Engineering Association (NEA No. 36693) $|$ Best Aggregate Percentage Award} \\
 		}
-	}
+		}
 \end{itemize}
 
 %-------------------------------------------
