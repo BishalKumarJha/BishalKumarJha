@@ -17,8 +17,8 @@
       "AutoCAD"
     ],
     "stats": [],
-    "link_label": "",
-    "link_url": "",
+    "link_label": "See the Revit model",
+    "link_url": "#p-office-revit",
     "figures": [
       {
         "image": "/images/office-model.webp",
@@ -58,8 +58,8 @@
       "Revit"
     ],
     "stats": [],
-    "link_label": "",
-    "link_url": "",
+    "link_label": "See the ETABS design",
+    "link_url": "#p-office-building",
     "figures": [
       {
         "image": "/images/office-revit-3d.webp",
@@ -168,9 +168,9 @@
     "system": "Steel I-beams strengthened with bonded CFRP plates",
     "featured": true,
     "summary": "Models that predict the ultimate load and governing failure mode of CFRP-strengthened steel beams in milliseconds.",
-    "challenge": "Steel beams strengthened with bonded CFRP plates are usually checked with simplified hand methods or with finite element models that take hours per case. Neither suits comparing many retrofit options.",
-    "approach": "I compiled a 292-specimen database from nine experimental and FEA studies with standardized units and traceable sources. I trained and compared random forest, gradient boosting, XGBoost, LightGBM, CatBoost and neural network models in Python on seven mechanics-based features, and validated them under four schemes, including grouped cross-validation by source study.",
-    "outcome": "The tool returns ultimate load and the governing failure mode in milliseconds, so strengthening schemes can be screened quickly within the range of the data. The study is published in Designs (MDPI), November 2026.",
+    "challenge": "CFRP-strengthened steel beams are checked with simplified hand methods or with finite element models that take hours per case, too slow for comparing retrofit options.",
+    "approach": "I trained and compared six machine learning models in Python on a database of tests and FEA results from nine studies, and validated them four ways, including by source study.",
+    "outcome": "The tool predicts ultimate load and the governing failure mode in milliseconds. The study is published in Designs (MDPI), November 2026.",
     "tools": [
       "Python",
       "XGBoost",
