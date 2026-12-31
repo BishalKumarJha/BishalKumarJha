@@ -132,7 +132,7 @@ content:
       - name: featured
         label: Full case study near the top
         type: boolean
-        description: Turn on for your strongest three or four projects. They show every figure large. The rest appear as cards that open in a window.
+        description: Turn on for your strongest three or four projects. They show the first figure large and the others small. The rest appear as cards that open in a window.
       - name: summary
         label: Card summary
         type: text
@@ -169,11 +169,12 @@ content:
       - name: link_url
         label: Link address
         type: string
+        description: "A web address, or #p- and another project's short web name to open that project, for example #p-office-revit."
       - name: figures
         label: Figures
         type: object
         list: true
-        description: Case studies show every figure in this order. Cards use the first one. Upload drawings, models or screenshots.
+        description: The first figure is the large one on a case study and the picture on a card. Upload drawings, models or screenshots. 
         fields:
           - name: image
             label: Image
