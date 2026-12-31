@@ -43,6 +43,47 @@
     ]
   },
   {
+    "title": "Revit model of the office building",
+    "slug": "office-revit",
+    "category": "Buildings",
+    "context": "Personal project, 2026",
+    "location": "Nepal",
+    "system": "Reinforced concrete frame on isolated footings",
+    "featured": false,
+    "summary": "Revit structural model of the office building designed in ETABS, from the isolated footings to the stair cover, including column and footing reinforcement.",
+    "challenge": "Turn the ETABS design of the office building into a Revit structural model.",
+    "approach": "I set up the grids and levels from the footing to the stair cover, modeled the isolated footings, columns and beams at every level, placed column and footing reinforcement, and created 3D, section and reinforcement views from the model.",
+    "outcome": "",
+    "tools": [
+      "Revit"
+    ],
+    "stats": [],
+    "link_label": "",
+    "link_url": "",
+    "figures": [
+      {
+        "image": "/images/office-revit-3d.webp",
+        "caption": "Revit 3D view of the frame and isolated footings",
+        "background": "dark"
+      },
+      {
+        "image": "/images/office-revit-stair.webp",
+        "caption": "3D view toward the stair tower",
+        "background": "dark"
+      },
+      {
+        "image": "/images/office-revit-section.webp",
+        "caption": "Section through a column and its footing, showing the footing reinforcement",
+        "background": "dark"
+      },
+      {
+        "image": "/images/office-revit-rebar.webp",
+        "caption": "Column reinforcement on grid 4, from the footing to the stair cover",
+        "background": "dark"
+      }
+    ]
+  },
+  {
     "title": "Steel truss bridge",
     "slug": "truss-bridge",
     "category": "Bridges",
