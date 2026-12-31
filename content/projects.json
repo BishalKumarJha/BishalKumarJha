@@ -48,11 +48,11 @@
     "category": "Buildings",
     "context": "Personal project, 2026",
     "location": "Nepal",
-    "system": "Reinforced concrete frame on isolated footings",
+    "system": "Reinforced concrete frame on isolated and combined footings",
     "featured": false,
-    "summary": "Revit structural model of the office building designed in ETABS, from the isolated footings to the stair cover, including column and footing reinforcement.",
+    "summary": "Revit structural model of the office building designed in ETABS, with foundation and framing plans and column and footing reinforcement.",
     "challenge": "Turn the ETABS design of the office building into a Revit structural model.",
-    "approach": "I set up the grids and levels from the footing to the stair cover, modeled the isolated footings, columns and beams at every level, placed column and footing reinforcement, and created 3D, section and reinforcement views from the model.",
+    "approach": "I set up the grids and levels from the footing to the stair cover, modeled the footings, columns, and main and secondary beams at every level, placed column and footing reinforcement, and created foundation and framing plans, a frame elevation and 3D views from the model.",
     "outcome": "",
     "tools": [
       "Revit"
@@ -63,22 +63,32 @@
     "figures": [
       {
         "image": "/images/office-revit-3d.webp",
-        "caption": "Revit 3D view of the frame and isolated footings",
+        "caption": "Revit 3D view of the frame and footings",
         "background": "dark"
       },
       {
-        "image": "/images/office-revit-stair.webp",
-        "caption": "3D view toward the stair tower",
+        "image": "/images/office-revit-foundation.webp",
+        "caption": "Foundation plan with isolated footings and a combined footing on grid B",
+        "background": "dark"
+      },
+      {
+        "image": "/images/office-revit-framing.webp",
+        "caption": "Framing plan with main and secondary beams",
         "background": "dark"
       },
       {
         "image": "/images/office-revit-section.webp",
-        "caption": "Section through a column and its footing, showing the footing reinforcement",
+        "caption": "Frame elevation from the footings to the stair cover",
         "background": "dark"
       },
       {
         "image": "/images/office-revit-rebar.webp",
         "caption": "Column reinforcement on grid 4, from the footing to the stair cover",
+        "background": "dark"
+      },
+      {
+        "image": "/images/office-revit-stair.webp",
+        "caption": "3D view from the back left, with the column and footing reinforcement",
         "background": "dark"
       }
     ]
